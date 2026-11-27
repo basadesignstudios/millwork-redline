@@ -38,3 +38,10 @@ The rule set, the checks and the by-eye checklist are encrypted in the page (AES
 access code via PBKDF2) and only unlock in the browser after the code is entered. The public page
 and this repository carry no rule wording. To change the code, rebuild with a new `MR_ACCESS_CODE`
 and republish; testers then enter the new code.
+
+## Deep check
+
+On the claude.ai version of the tool (https://claude.ai/artifact/QpvG4i1PWXNTZ9UR1b2BHW), signed-in users can run a
+deep check: Claude reviews each millwork drawing with the millwork team's own skill on the viewer's own Claude
+account (free accounts work, within their plan's limits). Its markups are tagged "Redline App (Claude)". This
+page links there; it can't call Claude itself. The skill text is bundled into the locked part of the page.
